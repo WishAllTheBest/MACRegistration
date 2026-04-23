@@ -1,0 +1,8 @@
+open3d
+numpy
+scipy
+torch
+python-igraph
+
+# Optional / dev
+# If you use a specific version, pin like: torch==2.2.0
